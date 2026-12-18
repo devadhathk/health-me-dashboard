@@ -1,0 +1,19 @@
+# Python & uv environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Raw dataset (~90 MB - ignored; download via curl in README)
+data/raw/
+
+# Keep data/processed/health_me.db tracked so the dashboard runs out of the box
+
+# macOS & editor files
+.DS_Store
+.vscode/
+
+# Streamlit secrets (if added later)
+.streamlit/secrets.toml
