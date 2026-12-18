@@ -40,6 +40,11 @@ Interactive Streamlit + Plotly Dashboard
 
 Benchmarking against a naive persistence baseline (`lag_1`) highlights an important time-series lesson: on a heavily smoothed 7-day rolling average where consecutive days overlap, simple lag-1 persistence is a strong baseline. Combined with post-peak regime shifts during the chronological test period, a tree-based model like Random Forest can underperform persistence on raw magnitude—demonstrating why rigorous baseline comparison and error auditing matter before deploying forecasting models in public health settings.
 
+## M&E Deliverables
+
+- **1-Page Audit Report:** [`reports/audit_report.md`](reports/audit_report.md) — summarizes pre-cleaning completeness, anomalies fixed, and model validation takeaways.
+- **Excel Validation Workbook:** [`reports/me_validation_report.xlsx`](reports/me_validation_report.xlsx) — 5-sheet formatted workbook (Executive Summary, Data Quality Audit, Model Evaluation, Country Summary, Monthly Clean Data) generated via `src/health_me_dashboard/generate_reports.py`.
+
 ## Project Structure
 
 ```text
