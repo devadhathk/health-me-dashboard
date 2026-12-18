@@ -4,6 +4,9 @@ An end-to-end public health analytics and Monitoring & Evaluation (M&E) mini-pro
 
 The pipeline audits raw global surveillance records for real-world data quality issues, cleans and normalizes daily metrics into a relational SQLite database, benchmarks a machine learning forecasting model against a naive baseline across 10 countries, and serves an interactive dashboard for exploration.
 
+![Dashboard Preview](docs/dashboard.png)
+
+
 ## Project Architecture
 
 ```text
